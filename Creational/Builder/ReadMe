@@ -1,0 +1,40 @@
+Intention
+    -> separate the Construction of a complex object from its representation so that the same construction process can create different representation.
+   - هنا انا بفصل الحاجات المعقدة عن التقديم (شكله ايه كمبيوتر بسيط اهو)
+  ال complex constructor اللي انا فصلته ده اقدر استخدمه تاني عشان اقدم منه انواع مختلفة
+
+  -انا هنا بفصل ال build عن ال representation
+Examples -> Computer, Response Interface (Real world scenario)
+
+
+
+
+Computer
+    - Monitor
+    - Cooling System
+    - UPS
+    - Motherboard
+        - CPU
+        - RAM
+        - GPU
+        - Sockets
+    - Mouse
+    - Keyboard
+
+
+    #1 Simple Computer Machine ( Monitor + Mouse + Keyboard + mother board (CPU - RAM - GPU) )
+    #2 Computer With Cooling System (#1 + Cooling System )
+    #3 Computer With Cooling System and Power backup (#2 + UPS)
+
+
+    Class Computer
+        Monitor     monitor
+        MotherBoard motherBoard
+        Keyboard    keyboard
+        Mouse       mouse
+
+        constructor (Monitor , Motherboard , Mouse , Keyboard , withCoolingSystem , withPowerBackup)  -> ده complex constructor
+
+
+    Class ComputerWithCoolingSystem extends Computer
+    Class ComputerWithAllGadgets extends Computer

@@ -1,0 +1,22 @@
+FactoryMethod:
+    Intention(الغرض منه)->  Define interface for creating an object, but let subclasses decide which class to instantiate(انشاء مثيل).
+                            Factory Method lets a class defer instantiation to subclasses.
+    Also known as -> Virtual Constructor.
+    Examples -> Dialog , Content Validator.
+
+    - بص انت هنا بتعمل interface اساسي بس الكلاس ده مش هو اللي بيخلق ال object لا هو بيستني ال subclass هي اللي تقوله
+    - هنا انا بستخدم ال encapsulation عشان اخفي عملية ال creation
+
+
+/** Button-> Product
+    * Concrete Product A  -> SystemButton
+    * Concrete Product B  -> WebButton
+    * Concrete Product C  -> UiButton
+*/
+
+/** Dialog -> Creator           // here the creator need to instantiate product , so i made Factory Method (CreatButton() : Button )
+    * Concrete Creator A  -> SystemButton
+    * Concrete Creator B  -> WebButton
+    * Concrete Creator C  -> UiButton
+*/
+

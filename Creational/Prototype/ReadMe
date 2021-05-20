@@ -1,0 +1,3 @@
+Intention   -> Specify the kinds of objects to create using a prototypical instance, and can create new object by copying this prototype
+
+Example     -> EmployeePrototype (Real world scenario)

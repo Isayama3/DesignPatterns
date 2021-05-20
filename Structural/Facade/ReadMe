@@ -1,0 +1,4 @@
+intention   ->  Provide a unified (موحد) interface to a set of interfaces in a subsystem.
+                Facade defines a higher level interface that makes the subsystem easier to use.
+
+Example     -> File Converter.

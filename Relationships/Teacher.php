@@ -1,0 +1,43 @@
+<?php
+namespace DesignPatterns\Relationships;
+require_once __DIR__ . '\Student.php';
+
+use designPatterns\Relationships\Printer\Printer;
+use designPatterns\Relationships\Student;
+
+abstract class Teacher
+{
+    protected string $name;
+
+    /**
+     * Teacher constructor.
+     * @param string $name
+     */
+    public function __construct(string $name)
+    {
+        $this->name = $name;
+    }
+
+    public function getName():string
+    {
+        return $this->name;
+    }
+
+    public function sayWelcome(Printer $printer):string
+    {
+        $printer->setStringToBePrinted($this->name);
+        return $printer->printToScreen();
+    }
+
+    abstract public function assignAHomeWork():string;
+
+
+    public function evaluateStudentHomeWork(Student $student) : string
+    {
+        if ($student->getHomeWorkScore() >= 50){
+            return 'success';
+        }
+        return 'false';
+    }
+
+}

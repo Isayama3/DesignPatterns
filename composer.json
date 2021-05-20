@@ -1,0 +1,13 @@
+{
+  "autoload": {
+    "psr-4": {
+      "polymorphism\\": "Polymorphism/",
+      "structural\\": "Structural/",
+      "creational\\": "Creational/",
+      "behavioral\\": "Behavioral/"
+    }
+  },
+  "require": {
+    "ext-json": "*"
+  }
+}

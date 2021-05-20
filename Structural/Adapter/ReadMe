@@ -1,0 +1,6 @@
+intention   ->  convert teh interface of a class into another interface clients expect.
+                Adapter lets classes work together that couldn't otherwise because of incompatible interfaces.
+
+Also known as -> Wrapper
+
+Examples    ->  SMS Clients, Database Adapter

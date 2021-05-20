@@ -1,0 +1,6 @@
+Intention   -> Provide an interface for ((creating)) ((families)) of related or dependent objects without specifying their concrete classes.
+
+Examples    -> Form Abstract Factory
+
+- انا هنا بكون عائلات بتشكلي سياق معين انا بشتغل بيه ,, اكريت مجموعة من ال objects مش ب build كائن معين او product معين
+- في ال builder انا بحط مجموعه من خطوات البناء عشان تتطلعلي concrete product معين

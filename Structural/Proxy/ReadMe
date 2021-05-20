@@ -1,0 +1,5 @@
+Intention   -> Provide a surrogate or placeholder for another object to control access to it.
+Also known as   -> Surrogate(بديل).
+Example ->  Router Interface.
+
+- يبقى عندي object واتحكم ف ال access بتاعه
